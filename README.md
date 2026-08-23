@@ -2,7 +2,7 @@
   
 I am an independent contractor specializing in Unix systems administration and software development with a particular interest in [FreeBSD](https://www.freebsd.org). I am also very interested in cellular automata, complexity theory, self-organising systems, and universality.      
   
-I am the maintainer of several packages for [Termux](https://github.com/termux), an Android terminal emulator and Linux environment. I have also contributed to the FreeBSD port of Password Safe v1.24.  
+I am the maintainer of [several packages](https://github.com/termux/termux-packages/issues?q=is%3Aclosed%20is%3Apr%20author%3A%403ls-it) for [Termux](https://github.com/termux), an Android terminal emulator and Linux environment. I have also contributed to the FreeBSD port of Password Safe v1.24.  
    
 **By sponsoring my work, you can help support open source software development!**  
 
