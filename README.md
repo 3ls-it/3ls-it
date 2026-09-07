@@ -7,9 +7,7 @@ I am the maintainer of [several packages](https://github.com/termux/termux-packa
 **By sponsoring my work, you can help support open source software development!**  
 
 ##### Latest Activities/Accomplishments  
-- August 2026: **ATTENTION TI CALCULATOR ENTHUSIASTS!** Working on a suite of TI calculator utilities for Termux including [TiEmu](http://lpg.ticalc.org/prj_tiemu/), [TiLP2](http://lpg.ticalc.org/prj_tilp/) and the supporting libraries, bringing TI calculator connectivity and emulation to the Termux landscape. This is going well, and we are close to releasing these packages in the [Termux User Repository](https://github.com/termux-user-repository/tur), TUR.
-- 27 July: KStars is now in the [Termux Packages](https://github.com/termux/termux-packages) repository. I continue to work on the INDI drivers and hope to bring instrument control to Termux/Android.  
-- 19 July 2026: I've released v3.2.1 of my ChatGPT client [OpenAI Assistant](https://github.com/3ls-it/openai-assistant). This release adds file downloading of Code Interpreter container artifacts, as well as optional server-side conversation clean up. Additionally, debug logging is more verbose and much code clean-up/refactoring has been done. This maintenance release also closed a gap in server-side cleanup after abnormal termination.  
+- August 2026: **ATTENTION TI CALCULATOR ENTHUSIASTS!** Working on a suite of TI calculator utilities for Termux including [TiEmu](http://lpg.ticalc.org/prj_tiemu/), [TiLP2](http://lpg.ticalc.org/prj_tilp/) and the supporting libraries, bringing TI calculator connectivity and emulation to the Termux landscape. This is going well, and we are close to releasing these packages in the [Termux User Repository](https://github.com/termux-user-repository/tur), TUR. 
 
 ##### Using Sudo
 If you are on Ubuntu (or what ever) with passwordless, unlimited sudo, that's bad practice. Edit your `/etc/sudoers` to require your password. Please.  
