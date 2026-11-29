@@ -10,7 +10,7 @@ I am the maintainer of [several packages](https://github.com/termux/termux-packa
 ##### Latest Activities/Accomplishments  
 -->
 
-##### Using Sudo
+#### Using Sudo
 If you are on Ubuntu (or what ever) with passwordless, unlimited sudo, that's bad practice. Edit your `/etc/sudoers` to require your password. Please.  
   
 Quotes from Michael W. Lucas' book [Sudo Mastery, 2nd ed.](https://mwl.io/nonfiction/tools#sudo2):  
