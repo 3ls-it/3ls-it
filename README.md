@@ -6,8 +6,9 @@ I am the maintainer of [several packages](https://github.com/termux/termux-packa
    
 **By sponsoring my work, you can help support open source software development!**  
 
+<!--
 ##### Latest Activities/Accomplishments  
-- August 2026: **ATTENTION TI CALCULATOR ENTHUSIASTS!** Working on a suite of TI calculator utilities for Termux including [TiEmu](http://lpg.ticalc.org/prj_tiemu/), [TiLP2](http://lpg.ticalc.org/prj_tilp/) and the supporting libraries, bringing TI calculator connectivity and emulation to the Termux landscape. This is going well, and we are close to releasing these packages in the [Termux User Repository](https://github.com/termux-user-repository/tur), TUR. 
+-->
 
 ##### Using Sudo
 If you are on Ubuntu (or what ever) with passwordless, unlimited sudo, that's bad practice. Edit your `/etc/sudoers` to require your password. Please.  
